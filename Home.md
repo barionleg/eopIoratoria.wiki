@@ -11,6 +11,11 @@ https://barionleg.github.io/eopIoratoria/exhibits/mathematics/hopf-fibration/
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb4763fa-45df-4c65-8f31-a38eb34e453d" />
 
+https://exploratoria.github.io/exhibits/chemistry/buckyball/index.html
+
+<img width="1826" height="832" alt="image" src="https://github.com/user-attachments/assets/158ec094-fb35-403f-a9b9-d9d76b8005a3" />
+
+
 https://barionleg.github.io/eopIoratoria/exhibits/
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1b44d177-6fb9-41c5-8f6e-e772ecdf3668" />
