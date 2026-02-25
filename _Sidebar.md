@@ -1,4 +1,4 @@
-Stereographic_projection
+[Stereographic_projection](https://en.wikipedia.org/wiki/Stereographic_projection)
 
 
 
