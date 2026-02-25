@@ -7,5 +7,7 @@
 ### Riemann sphere: almost the whole earth in stereographic azimuthal projection 1:500.000.000 (254 dpi)
 
 
+<img width="792" height="301" alt="image" src="https://github.com/user-attachments/assets/9ce6059d-be1c-4ed5-b3c9-2e567b904d50" />
 
-![bild](https://en.wikipedia.org/wiki/File:Stereographic_projection_of_rational_points.svg)
+
+[Stereographic_projection_of_rational_points](https://en.wikipedia.org/wiki/File:Stereographic_projection_of_rational_points.svg)
