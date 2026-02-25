@@ -11,3 +11,15 @@
 
 
 [Stereographic_projection_of_rational_points](https://en.wikipedia.org/wiki/File:Stereographic_projection_of_rational_points.svg)
+
+[3-sphere](https://en.wikipedia.org/wiki/3-sphere)
+
+[<img width="500" height="444" alt="image" src="https://github.com/user-attachments/assets/b87184b9-c45b-4cc8-8790-1b194c4d642b" />
+](https://en.wikipedia.org/wiki/3-sphere)
+
+
+[List_of_formulae_involving_π](https://en.wikipedia.org/wiki/List_of_formulae_involving_%CF%80)
+
+[<img width="570" height="709" alt="image" src="https://github.com/user-attachments/assets/c70df013-77ad-4e22-bb9a-ffaca6be9289" />
+](https://en.wikipedia.org/wiki/List_of_formulae_involving_%CF%80)
+
