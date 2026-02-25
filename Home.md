@@ -1,5 +1,7 @@
 [Welcome to the eopIoratoria wiki!](https://github.com/barionleg/eopIoratoria/wiki/Home)
 
+barionleg-eopIoratoria
+
 barionleg.github.io/eopioratoria/ in phormat barionleg.github.io/eopIoratoria/ within exploratoria based on (skål) sadgegrdzelo სადღეგრძელო მაი$პიჼძელი (HögbÆRgs hagel Winstitutet setkva/sitkva vid zukunfts barionlegitimation at s.c. STARGATES) princips! An online hommage to the Exploratorium
 
 https://barionleg.github.io/eopIoratoria/
