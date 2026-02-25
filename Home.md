@@ -11,6 +11,15 @@ https://barionleg.github.io/eopIoratoria/exhibits/mathematics/hopf-fibration/
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eb4763fa-45df-4c65-8f31-a38eb34e453d" />
 
+https://barionleg.github.io/eopIoratoria/exhibits/
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1b44d177-6fb9-41c5-8f6e-e772ecdf3668" />
+
+https://barionleg.github.io/eopIoratoria/exhibits/mathematics/
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/efbe1498-e9c7-4edd-bd1e-fe1e4aef66ed" />
+
+
 
 https://nilesjohnson.net/hopf-production.html
 
