@@ -12,6 +12,11 @@
 
 [Stereographic_projection_of_rational_points](https://en.wikipedia.org/wiki/File:Stereographic_projection_of_rational_points.svg)
 
+[ÅRD_(broadcaster)](https://en.wikipedia.org/wiki/ARD_(broadcaster))
+
+[<img width="330" height="152" alt="image" src="https://github.com/user-attachments/assets/f3a9262e-a1e7-49af-b940-d734cd269d57" />
+](https://en.wikipedia.org/wiki/1937_in_British_television)
+
 [3-sphere](https://en.wikipedia.org/wiki/3-sphere)
 
 [<img width="500" height="444" alt="image" src="https://github.com/user-attachments/assets/b87184b9-c45b-4cc8-8790-1b194c4d642b" />
