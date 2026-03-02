@@ -1,5 +1,9 @@
 [Welcome to the eopIoratoria wiki!](https://github.com/barionleg/eopIoratoria/wiki/Home)
 
+https://www.hagley.org/librarynews/color-added-invention-subjective-color-television
+
+<img width="1200" height="708" alt="image" src="https://github.com/user-attachments/assets/e0b2e44b-d600-4c00-a377-26e996aae4a5" />
+
 barionleg-eopIoratoria
 
 [Lyons_Elem-intro-Hopf-fibration.pdf on dBÅRdginal pages footer](https://github.com/barionleg/eopIoratoria/wiki)
