@@ -2,7 +2,7 @@
 
 https://www.youtube.com/watch?v=5AjCKA220hQ
 
-<img width="1911" height="1079" alt="image" src="https://github.com/user-attachments/assets/86e1bc51-ee63-4e1b-8ed4-9b36b80de1ee" />
+<img width="911" height="479" alt="image" src="https://github.com/user-attachments/assets/86e1bc51-ee63-4e1b-8ed4-9b36b80de1ee" />
 
 
 https://www.hagley.org/librarynews/color-added-invention-subjective-color-television
