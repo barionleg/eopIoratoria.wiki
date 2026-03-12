@@ -1,5 +1,10 @@
 [Welcome to the eopIoratoria wiki!](https://github.com/barionleg/eopIoratoria/wiki/Home)
 
+https://www.youtube.com/watch?v=5AjCKA220hQ
+
+<img width="1911" height="1079" alt="image" src="https://github.com/user-attachments/assets/86e1bc51-ee63-4e1b-8ed4-9b36b80de1ee" />
+
+
 https://www.hagley.org/librarynews/color-added-invention-subjective-color-television
 
 <img width="1200" height="708" alt="image" src="https://github.com/user-attachments/assets/e0b2e44b-d600-4c00-a377-26e996aae4a5" />
