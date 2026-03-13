@@ -57,3 +57,11 @@ https://barionleg.github.io/eopIoratoria/exhibits/mathematics/
 https://nilesjohnson.net/hopf-production.html
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/de46b398-a000-4973-a5f1-469653aad316" />
+
+
+
+https://barionleg.github.io/eopIoratoria/cookbook/models/Television-and-Short-Wave-World-1937-07-S.pdf
+
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1e791866-1c70-4b71-9635-2286ff956c43" />
+
