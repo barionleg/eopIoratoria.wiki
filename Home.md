@@ -65,3 +65,9 @@ https://barionleg.github.io/eopIoratoria/cookbook/models/Television-and-Short-Wa
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/1e791866-1c70-4b71-9635-2286ff956c43" />
 
+
+
+# [Luminophore](https://en.wikipedia.org/wiki/Luminophore)
+
+## [Quantum_yield](https://en.wikipedia.org/wiki/Quantum_yield)
+
