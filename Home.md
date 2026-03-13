@@ -69,5 +69,9 @@ https://barionleg.github.io/eopIoratoria/cookbook/models/Television-and-Short-Wa
 
 # [Luminophore](https://en.wikipedia.org/wiki/Luminophore)
 
+In chemistry and materials science, a luminophore is the part of a molecule, coordination complex, or solid-state material that is responsible for its luminescence (light emission following excitation).[1][2] In molecular photochemistry, the closely related IUPAC-recommended term lumiphore refers to "a part of a molecular entity (or atom or group of atoms) in which electronic excitation associated with a given emission band is approximately localized", by analogy with chromophore for absorption.[3] In practice, the term luminophore is widely used across chemistry, physics, and engineering literature for both molecular and inorganic emitters.[2][4] Luminophores span a broad range of systems, including organic π-conjugated dyes, luminescent transition-metal complexes, lanthanide-doped phosphors, and semiconductor quantum dots.[2][5][6][7] Their emission properties are commonly described by the emission spectrum, quantum yield, and excited-state lifetime, which depend on the emitting state and on competing non-radiative deactivation pathways ("quenching").
+
 ## [Quantum_yield](https://en.wikipedia.org/wiki/Quantum_yield)
+
+In particle physics, the quantum yield (denoted Φ) of a radiation-induced process is the number of times a specific event occurs per photon absorbed by the system.
 
